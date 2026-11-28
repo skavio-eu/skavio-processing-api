@@ -33,7 +33,7 @@ One company-scoped API for document extraction, PDF and image tools, media proce
 
 - [Product and pricing](https://getskavio.com/api/)
 - [Live developer documentation](https://getskavio.com/api/docs/)
-- [Company workspace: register and create an API key](https://getskavio.com/dashboard/)
+- [API portal: register and create an API key](https://getskavio.com/developers/portal/?utm_source=github&utm_medium=readme&utm_campaign=processing-api)
 - [OpenAPI v1](openapi-v1.json) · [Developer guide](developer-guide.md)
 - [Python quickstart](quickstart.py) · [Node.js quickstart](quickstart.mjs) · [Bulk guide](bulk-guide.md)
 - [Postman public documentation](https://documenter.getpostman.com/view/58677341/2sBYHNWi4n) · [Collection](Skavio-Processing-API.postman_collection.json)
@@ -111,9 +111,13 @@ These examples are server-side starters. For the official Python and JavaScript 
 
 ### Postman
 
-Import the collection or fork its public workspace copy. Set **your own local/private environment** variable `api_key`; never save a real key in the public collection. Set `source_file` to a local source. Run Upload → Estimate → Submit → Job status → Download. Poll every 3–10 seconds until the job is terminal before downloading.
-Requests cover the API-key processing endpoints; administration, key creation, billing and webhook registration use an interactive company administrator session in the dashboard.
-Before a new business request, clear `upload_id`, `job_id`, `download_path`, `max_credits` and `idempotency_key` in your private environment. Preserve the idempotency key when retrying the same submission.
+`Skavio-Processing-API.postman_collection.json` is generated from `openapi-v1.json` by `python3 tools/build_postman.py`
+(`--check` verifies it is current): all 137 operations in 15 folders plus a **Quickstart** folder
+(wallet → upload → estimate → job capped at the estimate → poll → result) with test scripts that store the IDs.
+Each request has a body example and a saved example response; session-only operations (billing, keys, automatic
+top-up …) are marked *Web session only*. Set `api_key` as a *current value* only. The collection sends
+`User-Agent: skavio-postman/<version>`, sets a fresh `Idempotency-Key` when the variable is empty and never forwards
+the API key on the 307 redirect to signed result URLs.
 
 ## What can I process?
 

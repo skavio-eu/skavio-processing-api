@@ -1,3 +1,10 @@
+# OpenAPI 1.9.0 completed + Postman collection regenerated — 2026-11-28
+
+`openapi-v1.json` now lists every public `/v1` operation documented at getskavio.com/developers/api-reference/ (137;
+the repo copy had 92): accounting, Maya assistant/support, personal billing and the five automatic top-up operations
+(`/v1/wallet/auto-topup`, `…/setup`, `…/confirm`, `…/settings`, `…/disable`; web session only). The API itself is
+unchanged. The Postman collection is generated from the spec (`tools/build_postman.py`) with examples and a Quickstart.
+
 # API 1.9.0 / SDK 1.1.0 — 2026-10-04
 
 Added tenant-safe, idempotent bulk pause/cancel with safe in-flight drain and exactly-once settlement. Definitively cancelled bulks cannot resume. Added opt-in webhook/email notification history and company settings with frozen events, deduplication, bounded retries, billing-recipient safety and Czech/German/English text. Notifications default to disabled; email availability reflects configured transport. Python/JavaScript SDK registries cover all 92 OpenAPI operations; new convenience methods and matching TypeScript definitions include bulk controls and notification settings. Administrator settings require a company administrator web session. GET Retry-After supports HTTP dates; mutations are never automatically retried.
