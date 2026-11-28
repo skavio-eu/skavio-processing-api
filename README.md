@@ -36,7 +36,7 @@ One company-scoped API for document extraction, PDF and image tools, media proce
 - [API portal: register and create an API key](https://getskavio.com/developers/portal/?utm_source=github&utm_medium=readme&utm_campaign=processing-api)
 - [OpenAPI v1](openapi-v1.json) · [Developer guide](developer-guide.md)
 - [Python quickstart](quickstart.py) · [Node.js quickstart](quickstart.mjs) · [Bulk guide](bulk-guide.md)
-- [Postman public documentation](https://documenter.getpostman.com/view/58677341/2sBYHNWi4n) · [Collection](Skavio-Processing-API.postman_collection.json)
+- [Postman public documentation](https://documenter.getpostman.com/view/58677341/2sBYHNWi4n) · [Collection](Skavio-Processing-API.postman_collection.json) · [Environment](postman/Skavio.postman_environment.json) · [Public workspace setup](postman/PUBLIC_WORKSPACE.md)
 - [DEV.to integration article](https://dev.to/skavioeu/building-a-retry-safe-file-processing-api-estimates-idempotency-and-signed-webhooks-32p6)
 - [Webhook verification](verify_webhook.py)
 
