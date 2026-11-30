@@ -1,4 +1,4 @@
-# Dependabot (proposal 2026-11-28, security task): weekly dependency PRs, minor/patch grouped.
+# Dependabot (proposal 2026-11-28, security task): weekly dependency PRs, minor/patch grouped, security updates grouped.
 version: 2
 updates:
   - package-ecosystem: "pip"
@@ -12,6 +12,9 @@ updates:
       timezone: "Europe/Prague"
     open-pull-requests-limit: 5
     groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
       pip-minor-patch:
         update-types: ["minor", "patch"]
   - package-ecosystem: "github-actions"
