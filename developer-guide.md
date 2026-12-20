@@ -10,7 +10,7 @@ Live documentation: https://getskavio.com/api/docs/
 
 ## Your first processing job
 
-API base: https://getskavio.com/v1. Create a Skavio account and company profile in the company workspace, then create a read/write API key. The secret is shown once. A company receives 1,000 trial credits; availability is subject to the current signup policy.
+API base: https://getskavio.com/v1. Create a Skavio account and company profile in the company workspace, then create a read/write API key. The secret is shown once.
 
 Upload the source, estimate its price, submit the job with a stable idempotency key, poll until terminal status, then download the results. Do not put API keys in frontend code.
 
