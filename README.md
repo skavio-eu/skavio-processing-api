@@ -287,4 +287,8 @@ Expect HTTP 402 and decode `PAYMENT-REQUIRED`. Inspect the exact amount, Base US
 
 Separate [Skavio PDF, OCR & Document Processing MCP](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.skavio-eu%2Fprocessing/versions/0.2.8), version **0.2.8**, uses company OAuth at `https://getskavio.com/processing/mcp` and shared prepaid credits. [Processing docs](https://getskavio.com/processing/docs/mcp/) explain company ownership and measured jobs. Optional AgentTools relays require the caller's own key and current backend availability; preserve the idempotency key, poll status, download results and verify SHA256. HTTP `/x402/v1/processing` stays disabled.
 
+## Skavio links
 
+- Website: [getskavio.com](https://getskavio.com/?utm_source=github&utm_medium=readme)
+- German-language document tools: [dokutakt.de](https://dokutakt.de/?utm_source=github&utm_medium=readme)
+- Articles: [DEV](https://dev.to/skavioeu) · [Medium](https://medium.com/@skavioeu)
